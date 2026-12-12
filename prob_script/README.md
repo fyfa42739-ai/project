@@ -54,8 +54,8 @@
 
 ### 2. Клонирование и установка зависимостей
 ```bash
-git clone <ссылка-на-ваш-репозиторий>
-cd <папка-проекта>
+git clone https://github.com/fyfa42739-ai/project.git
+cd project/prob_script
 python -m venv venv
 ```
 
