@@ -38,8 +38,8 @@
 
 ### 1. Клонирование репозитория и установка зависимостей
 ```bash
-git clone <ссылка-на-ваш-репозиторий>
-cd <папка-проекта>
+git clone https://github.com/fyfa42739-ai/project.git
+cd project/AI_bot
 python -m venv venv
 ```
 
