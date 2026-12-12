@@ -31,8 +31,8 @@
 
 ### 1. Клонирование репозитория и установка зависимостей
 ```bash
-git clone <ссылка-на-ваш-репозиторий>
-cd <папка-проекта>
+git clone https://github.com/fyfa42739-ai/project.git
+cd project/subscription_check
 python -m venv venv
 source venv/bin/activate  # Для Linux/macOS
 venv\Scripts\activate   # Для Windows
